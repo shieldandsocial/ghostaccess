@@ -6,6 +6,18 @@ Removed collaborators who keep workspace access, share links that outlive expiry
 
 GhostAccess is an offline analyzer + lifecycle test plan for security researchers. You capture traffic yourself with your own test accounts (DevTools → Save all as HAR), revoke access, capture again, and GhostAccess flags what should be dead but still succeeded.
 
+## Demo
+
+Watch GhostAccess in action — finding access that survived revocation:
+
+https://github.com/user-attachments/assets/cdd54590-d243-4713-ab7f-48532152f6eb
+
+How it works:
+
+1. `node bin/cli.js plan` — get the lifecycle test plan: 12 revocation events (removed collaborator, expired share, rotated API key, password-reset sessions, and more), each with steps and the expected result.
+2. With test accounts you own, capture a baseline HAR in DevTools (**Save all as HAR**), revoke the access, then capture again.
+3. `node bin/cli.js analyze after.har --baseline before.har --revoked-at <time>` — GhostAccess flags what should be dead but still succeeded. Exit code `3` when high/critical ghost access is found, so it fits CI.
+
 ## Quick start
 
 ```bash
