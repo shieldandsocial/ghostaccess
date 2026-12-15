@@ -1,1 +1,26 @@
-{"author":"Taseer Hussain","bin":{"ghostaccess":"bin/cli.js"},"description":"Offline analyzer that finds access surviving revocation: removed collaborators, expired share links, rotated API keys, disabled accounts. Zero dependencies, zero network.","engines":{"node":">=18"},"keywords":["bug-bounty","authorization","revocation","idor","bola","har","security"],"license":"MIT","main":"lib/ghost.js","name":"ghostaccess","scripts":{"test":"node --test"},"version":"1.0.0"}
+{
+  "author": "Taseer Hussain",
+  "bin": {
+    "ghostaccess": "bin/cli.js"
+  },
+  "description": "Offline A/B revocation replay planner + analyzer + report generator: finds access surviving revocation. Zero dependencies, zero network.",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "bug-bounty",
+    "authorization",
+    "revocation",
+    "idor",
+    "bola",
+    "har",
+    "security"
+  ],
+  "license": "MIT",
+  "main": "lib/ghost.js",
+  "name": "ghostaccess",
+  "scripts": {
+    "test": "node --test"
+  },
+  "version": "1.1.0"
+}
