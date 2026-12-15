@@ -21,7 +21,7 @@ How it works:
 ## Quick start
 
 ```bash
-git clone https://github.com/taseershah00/ghostaccess
+git clone https://github.com/shieldandsocial/ghostaccess
 cd ghostaccess
 node bin/cli.js plan
 node bin/cli.js analyze examples/after-revocation.har \
